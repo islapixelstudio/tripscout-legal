@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy – TripScout</title>
+  <meta name="robots" content="index,follow" />
+  <meta name="color-scheme" content="light dark" />
+  <style>
+    :root{
+      --bg:#09131e;
+      --card:rgba(255,255,255,.07);
+      --card2:rgba(255,255,255,.045);
+      --text:rgba(244,248,251,.94);
+      --muted:rgba(244,248,251,.70);
+      --muted2:rgba(244,248,251,.55);
+      --border:rgba(143,228,219,.16);
+      --accent:#8fe4db;
+      --accent2:#d8ba73;
+      --shadow:0 18px 54px rgba(0,0,0,.42);
+      --radius:22px;
+      --radius2:16px;
+      --max:980px;
+      --mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;
+      --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji";
+    }
+    @media (prefers-color-scheme: light){
+      :root{
+        --bg:#f7f9fc;
+        --card:rgba(255,255,255,.86);
+        --card2:rgba(24,59,99,.045);
+        --text:#111827;
+        --muted:#5b6675;
+        --muted2:rgba(91,102,117,.74);
+        --border:#d8e4ec;
+        --accent:#183b63;
+        --accent2:#d6b36a;
+        --shadow:0 18px 54px rgba(15,39,71,.10);
+      }
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:var(--sans);
+      color:var(--text);
+      background:
+        radial-gradient(1100px 650px at 12% -12%, rgba(143,228,219,.23), transparent 56%),
+        radial-gradient(850px 560px at 95% 0%, rgba(216,186,115,.18), transparent 52%),
+        radial-gradient(920px 700px at 50% 116%, rgba(31,138,138,.15), transparent 56%),
+        var(--bg);
+    }
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    p,li{line-height:1.65;color:var(--muted)}
+    h1,h2,h3{color:var(--text);letter-spacing:-.02em}
+    h1{font-size:34px;margin:0 0 8px}
+    h2{font-size:18px;margin:28px 0 10px}
+    h3{font-size:14px;margin:16px 0 8px;color:var(--text)}
+    code{font-family:var(--mono);font-size:.95em;background:var(--card2);border:1px solid var(--border);padding:2px 7px;border-radius:10px}
+    .wrap{max-width:var(--max);margin:0 auto;padding:26px 18px 60px}
+    .topbar{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:linear-gradient(to bottom, rgba(9,19,30,.72), rgba(9,19,30,0));border-bottom:1px solid rgba(143,228,219,.10)}
+    @media (prefers-color-scheme: light){.topbar{background:linear-gradient(to bottom, rgba(247,249,252,.90), rgba(247,249,252,0));border-bottom:1px solid rgba(24,59,99,.08)}}
+    .topbar .wrap{padding:14px 18px}
+    .brand{display:flex;align-items:center;gap:10px;min-height:28px}
+    .dot{width:10px;height:10px;border-radius:99px;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 10px 30px rgba(143,228,219,.25);flex:0 0 auto}
+    .brand strong{font-weight:700}
+    .brand span{color:var(--muted2);font-size:13px}
+    .hero{padding:18px 0 6px}
+    .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+    .pill{font-size:12px;color:var(--muted);background:var(--card2);border:1px solid var(--border);padding:7px 10px;border-radius:999px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;backdrop-filter:blur(18px)}
+    .layout{display:grid;grid-template-columns:1fr;gap:16px}
+    @media (min-width:980px){.layout{grid-template-columns:280px 1fr;align-items:start}}
+    .toc{padding:16px}
+    .toc h2{margin:0 0 10px;font-size:14px;color:var(--text)}
+    .toc a{display:block;padding:8px 10px;border-radius:12px;color:var(--muted);border:1px solid transparent}
+    .toc a:hover{background:var(--card2);border-color:var(--border);text-decoration:none;color:var(--text)}
+    .toc small{display:block;color:var(--muted2);margin:10px 0 0;line-height:1.4}
+    .content{padding:18px 18px 8px}
+    .section{padding:0 0 14px;border-top:1px solid rgba(143,228,219,.10);margin-top:18px}
+    @media (prefers-color-scheme: light){.section{border-top:1px solid rgba(24,59,99,.08)}}
+    .section:first-of-type{border-top:none;margin-top:0}
+    .hint{background:var(--card2);border:1px solid var(--border);border-radius:var(--radius2);padding:12px;color:var(--muted);margin:14px 0 0}
+    .grid2{display:grid;grid-template-columns:1fr;gap:12px;margin:12px 0 4px}
+    @media(min-width:720px){.grid2{grid-template-columns:1fr 1fr}}
+    .box{background:var(--card2);border:1px solid var(--border);border-radius:var(--radius2);padding:12px}
+    .box b{color:var(--text)}
+    ul{margin:8px 0 0 18px}
+    li{margin:6px 0}
+    .footer{padding:14px 18px 18px;border-top:1px solid rgba(143,228,219,.10);color:var(--muted2);font-size:13px}
+    @media (prefers-color-scheme: light){.footer{border-top:1px solid rgba(24,59,99,.08)}}
+    @media print{body{background:white;color:black}.topbar{position:static;background:none;border:none}.card{box-shadow:none}.toc{display:none}a{color:black;text-decoration:underline}.footer{border-top:1px solid #ddd}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <div class="brand">
+        <div class="dot" aria-hidden="true"></div>
+        <div>
+          <strong>TripScout</strong>
+          <span>Privacy Policy</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <h1>Privacy Policy</h1>
+      <div class="meta" aria-label="Policy metadata">
+        <div class="pill">Last updated: <b>May 5, 2026</b></div>
+        <div class="pill">Applies to: <b>TripScout iOS App</b></div>
+        <div class="pill">Contact: <b>islapixelstudio@gmail.com</b></div>
+      </div>
+      <p style="margin-top:14px">
+        This Privacy Policy explains what information TripScout may collect and process when you use the app,
+        how that information is used, and when it may be shared with service providers that support core app features.
+      </p>
+    </div>
+
+    <div class="layout">
+      <nav class="card toc" aria-label="Table of contents">
+        <h2>Contents</h2>
+        <a href="#definitions">Definitions</a>
+        <a href="#data">Information we collect</a>
+        <a href="#use">How we use information</a>
+        <a href="#sharing">Sharing & service providers</a>
+        <a href="#purchases">Purchases & subscriptions</a>
+        <a href="#retention">Data retention</a>
+        <a href="#choices">Your choices</a>
+        <a href="#security">Security</a>
+        <a href="#children">Children’s privacy</a>
+        <a href="#changes">Changes</a>
+        <a href="#contact">Contact</a>
+        <small>
+          Review the contact and company details before publishing if your App Store seller or support address changes.
+        </small>
+      </nav>
+
+      <article class="card content">
+        <section class="section" id="definitions">
+          <h2>Definitions</h2>
+          <p><b>Company</b> (“we”, “us”, “our”) refers to the operator of TripScout.</p>
+          <p><b>Service</b> refers to the TripScout iOS application and related public pages.</p>
+          <p><b>Personal Data</b> means information that relates to an identified or identifiable individual.</p>
+          <p><b>Usage Data</b> means technical and interaction data generated when you use the Service.</p>
+          <p><b>Service Provider</b> means a third party that processes information on our behalf to support app functionality.</p>
+        </section>
+
+        <section class="section" id="data">
+          <h2>Information we collect</h2>
+          <div class="grid2">
+            <div class="box">
+              <b>Travel data and app content</b>
+              <ul>
+                <li>Countries, stays, dates, trips, route records, travel limits, visa-limit settings, saved locations, and app preferences.</li>
+                <li>Flight reminder details you add, such as flight numbers, airports, dates, gates, terminals, and related schedule updates.</li>
+                <li>Route-video requests, route previews, video status, and downloaded route-video records.</li>
+              </ul>
+            </div>
+            <div class="box">
+              <b>Location, photos, and camera permissions</b>
+              <ul>
+                <li>Location data if you grant permission, including current-country detection, local airport, weather, route, regional safety, and travel-context features.</li>
+                <li>Photo library metadata you allow TripScout to scan, such as photo dates and captured locations, to restore recent travel history.</li>
+                <li>Camera access when you choose to scan boarding passes or similar travel documents.</li>
+              </ul>
+            </div>
+            <div class="box">
+              <b>Technical, analytics, and device information</b>
+              <ul>
+                <li>Device type, operating system version, app version, build number, language, locale, region, time zone, and similar diagnostic details.</li>
+                <li>Anonymous installation identifiers, Firebase anonymous user identifiers, push notification tokens, notification status, and app activity timestamps.</li>
+                <li>Feature usage events, performance information, crash logs, and error reports if enabled through Apple or integrated tools.</li>
+              </ul>
+            </div>
+            <div class="box">
+              <b>Purchases, support, and communications</b>
+              <ul>
+                <li>Information required to verify in-app purchases, subscriptions, and premium access.</li>
+                <li>Support-chat metadata and the information you choose to send when contacting support, such as your email address and message contents.</li>
+                <li>Advertising or attribution identifiers only where permitted by your iOS settings and consent choices.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="hint">
+            TripScout is designed as a travel tracking and planning app. Travel history, location information, and photo-location metadata may reveal sensitive details about where you have been or plan to go. Use only the permissions and features you are comfortable enabling.
+          </div>
+        </section>
+
+        <section class="section" id="use">
+          <h2>How we use information</h2>
+          <ul>
+            <li>To provide travel tracking, country reports, stay limits, visa-limit context, route maps, route videos, weather, currency, airport, ATM, regional safety, and flight reminder features.</li>
+            <li>To restore recent travel history from photo dates and captured locations when you choose to use photo restore.</li>
+            <li>To detect travel context, send reminders, deliver push notifications, and keep app state consistent across launches.</li>
+            <li>To sync eligible travel data, app settings, and flight notification data through iCloud or CloudKit where available.</li>
+            <li>To operate backend services, including entry-requirement lookups, visa-map lookups, passport-rank lookups, flight lookup, regional safety lookup, route-video rendering, currency data, and notification delivery.</li>
+            <li>To verify premium access, subscriptions, and purchase entitlements.</li>
+            <li>To respond to support requests, diagnose issues, measure reliability, prevent abuse, and improve the user experience.</li>
+          </ul>
+        </section>
+
+        <section class="section" id="sharing">
+          <h2>Sharing & service providers</h2>
+          <p>
+            We may share limited information with service providers only when necessary to operate, maintain, and improve TripScout.
+            These providers may include Apple services such as iCloud, CloudKit, WeatherKit, StoreKit, in-app purchases, and push notifications;
+            Firebase services for authentication, analytics, messaging, functions, Firestore, App Check, and storage;
+            RevenueCat for subscription entitlement management; Crisp for customer support chat; Mapbox and Apple mapping/location services for maps and place search; and other infrastructure, analytics, crash reporting, or attribution tools used by the app.
+          </p>
+          <p>
+            Route-video rendering, flight-alert subscriptions, visa and entry-requirement lookups, passport-rank checks, regional safety checks, airport data, currency data, and similar live features may require sending the relevant request data to backend services or third-party data providers.
+          </p>
+          <p>
+            We may also disclose information when required by law, to protect our rights, to investigate abuse, or to respond to valid legal requests.
+          </p>
+        </section>
+
+        <section class="section" id="purchases">
+          <h2>Purchases & subscriptions</h2>
+          <p>
+            TripScout may offer premium features, subscriptions, or one-time purchases. Purchases made in the iOS app are generally processed through Apple.
+            Subscription status and entitlement verification may also involve a subscription infrastructure provider used to unlock premium functionality.
+          </p>
+          <p>
+            We do not receive your full payment card details from Apple.
+          </p>
+        </section>
+
+        <section class="section" id="retention">
+          <h2>Data retention</h2>
+          <p>
+            We retain information only for as long as reasonably necessary for the purposes described in this policy,
+            including providing the Service, complying with legal obligations, resolving disputes, troubleshooting, preventing abuse, and enforcing agreements.
+          </p>
+          <p>
+            Travel data and preferences may remain on your device, in your iCloud account, or in app backups until you delete the data or delete the app, subject to iOS and iCloud behavior. Some backend records, support messages, purchase records, analytics, logs, and route-video processing records may be retained for operational, legal, or fraud-prevention reasons.
+          </p>
+        </section>
+
+        <section class="section" id="choices">
+          <h2>Your choices</h2>
+          <ul>
+            <li>You can stop using the Service at any time.</li>
+            <li>You can manage Location, Photos, Camera, Notifications, and Tracking permissions in iOS Settings.</li>
+            <li>You can choose not to use optional features such as photo restore, camera scanning, support chat, route-video rendering, or flight reminders.</li>
+            <li>You can delete TripScout data through the app where available, or delete the app to remove locally stored data from your device, subject to iOS, iCloud, and backup behavior.</li>
+            <li>You can manage subscriptions through your Apple ID account settings.</li>
+            <li>You can contact us regarding privacy questions using the email listed below.</li>
+          </ul>
+        </section>
+
+        <section class="section" id="security">
+          <h2>Security</h2>
+          <p>
+            We use reasonable administrative, technical, and organizational measures designed to protect information.
+            No method of transmission or storage is completely secure, so absolute security cannot be guaranteed.
+          </p>
+        </section>
+
+        <section class="section" id="children">
+          <h2>Children’s privacy</h2>
+          <p>
+            TripScout is not directed to children under 13, and we do not knowingly collect personal information from children under 13.
+            If you believe a child has provided personal information, please contact us so we can review and address the issue.
+          </p>
+        </section>
+
+        <section class="section" id="changes">
+          <h2>Changes</h2>
+          <p>
+            We may update this Privacy Policy from time to time. When we do, we will revise the “Last updated” date on this page.
+            Your continued use of TripScout after an update means you accept the revised policy.
+          </p>
+        </section>
+
+        <section class="section" id="contact">
+          <h2>Contact</h2>
+          <p>
+            For privacy questions, contact: <a href="mailto:islapixelstudio@gmail.com">islapixelstudio@gmail.com</a>
+          </p>
+        </section>
+      </article>
+    </div>
+
+    <div class="card footer">
+      This document is provided as a publishable template for TripScout. Review all legal, company, provider, retention, and jurisdiction details before going live.
+    </div>
+  </main>
+</body>
+</html>
